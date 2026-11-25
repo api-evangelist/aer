@@ -105,22 +105,28 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Aer Cdr Energy Api Overlay](https://apis.io/overlays/aer/aer-cdr-energy-api-overlay/)
-- [Aer Cds Common Api Overlay](https://apis.io/overlays/aer/aer-cds-common-api-overlay/)
+- [Australian Energy Regulator Cdr Energy Api Overlay](https://apis.io/overlays/aer/aer-cdr-energy-api-overlay/)
+- [Australian Energy Regulator Cds Common Api Overlay](https://apis.io/overlays/aer/aer-cds-common-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Australian Energy Regulator API Rules](https://apis.io/rules/aer/aer-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aer Authentication](https://apis.io/security/aer/aer-authentication/)
-- [Aer Domain Security](https://apis.io/security/aer/aer-domain-security/)
-- [Aer Vulnerability Disclosure](https://apis.io/security/aer/aer-vulnerability-disclosure/)
+- [Australian Energy Regulator Authentication](https://apis.io/security/aer/aer-authentication/)
+- [Australian Energy Regulator Domain Security](https://apis.io/security/aer/aer-domain-security/)
+- [Australian Energy Regulator Vulnerability Disclosure](https://apis.io/security/aer/aer-vulnerability-disclosure/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aer Rate Limits](https://apis.io/rate-limits/aer/aer-rate-limits/)
+- [Australian Energy Regulator Rate Limits](https://apis.io/rate-limits/aer/aer-rate-limits/)
 
 ## Where to find this API
 
@@ -139,28 +145,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.6** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 44.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 68.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 35.1 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 23.4** — agent-aware
+**Agent readiness 29.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -168,13 +174,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 26.2** — Energy & Utilities
 
